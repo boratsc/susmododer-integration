@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SUSModder.Integration</AssemblyName>
+    <RootNamespace>SUSModder.Integration</RootNamespace>
+    <Description>BepInEx 6 BE plugin for SUSModder lobby code auto-detection. Supports TOU-Mira and TownOfUs-Syzyf.</Description>
+    <Version>1.0.0</Version>
+    <Authors>SUSModder</Authors>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <!--
+      AmongUsPath: opcjonalna ścieżka do Among Us do referencji interop assembly.
+      dotnet build -p:AmongUsPath="C:\...\Among Us"
+    -->
+    <AmongUsPath Condition="'$(AmongUsPath)' == ''"></AmongUsPath>
+
+    <!-- Suppress warnings for missing references -->
+    <NoWarn>$(NoWarn);MSB3245</NoWarn>
+  </PropertyGroup>
+
+  <!-- ============================================================
+       NuGet Packages
+       
+       UWAGA: BepInEx + Il2CppInterop assembly są dostarczane przez
+       BepInEx w katalogu gry. NuGet jest używany tylko do kompilacji.
+       ============================================================ -->
+  <ItemGroup>
+    <!-- BepInEx 6 Bleeding Edge (Unity IL2CPP) -->
+    <!-- Private=false: runtime DLL pochodzi z BepInEx w grze, nie z NuGet -->
+    <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.755" Private="false" ExcludeAssets="runtime;native" />
+  </ItemGroup>
+
+</Project>

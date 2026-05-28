@@ -1,0 +1,13 @@
+Place required BepInEx and Among Us assemblies here.
+Run scripts/setup-dev.ps1 to copy them from your Among Us installation.
+
+Required files:
+  - BepInEx.Core.dll        (from Among Us\BepInEx\core\)
+  - BepInEx.IL2CPP.dll      (from Among Us\BepInEx\core\)
+  - 0Harmony.dll            (from Among Us\BepInEx\core\)
+  - Assembly-CSharp.dll     (from Among Us\BepInEx\interop\)
+  - UnityEngine.CoreModule.dll (from Among Us\BepInEx\interop\)
+
+Optional (for type reference):
+  - TownOfUs-Mira.dll       (from Among Us\BepInEx\plugins\)
+  - TownOfUs-Syzyf.dll      (from Among Us\BepInEx\plugins\)

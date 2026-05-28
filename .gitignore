@@ -1,0 +1,54 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.cache
+*.nupkg
+*.snupkg
+
+# Visual Studio
+.vs/
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Reference assemblies (kopiowane lokalnie z Among Us)
+libs/*.dll
+libs/*.pdb
+libs/*.xml
+
+# NuGet lock file (from BepInEx BE NuGet feed)
+packages.lock.json
+
+# Build output
+publish/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary
+*.tmp
+*.bak
+~$*
+
+# OpenCode
+.opencode/
+CLAUDE.md
